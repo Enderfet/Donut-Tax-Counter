@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "taxtracker",
+  "version": "1.0.0",
+  "name": "Donut Tax Tracker",
+  "description": "Tracks the DonutSMP tax you lose each day.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.taxtracker.TaxTracker"],
+    "modmenu": ["dev.taxtracker.ModMenuHook"]
+  },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
